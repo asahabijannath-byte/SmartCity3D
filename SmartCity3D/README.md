@@ -36,8 +36,4 @@ A 3D Smart City Simulator built in **C++11** using fixed-function **OpenGL (`<GL
 4. Copy `freeglut.dll` into the same directory as the built `.exe` (`bin/Debug/` or `bin/Release/`).
 5. Press **F9** to build and run.
 
-## Screenshots
-Place output screenshots inside `screenshots/` and reference them here once captured:
-- `Figure 1`: Main Smart City 3D view (`screenshots/phase1_main.png`)
-- `Figure 2`: Angled street and block view (`screenshots/phase1_angle.png`)
-- `Figure 3`: Elevated overview (`screenshots/phase1_overview.png`)
+
